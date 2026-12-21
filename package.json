@@ -47,7 +47,7 @@
     "postgres": "^3.4.9",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-email": "^3.0.4",
+    "react-email": "^6.11.21",
     "react-hook-form": "^7.54.2",
     "resend": "^4.0.0",
     "sharp": "^0.33.5",
@@ -55,7 +55,7 @@
     "tailwindcss": "^3.4.17",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.7.0",
-    "workflow": "^4.2.2",
+    "workflow": "^4.8.19",
     "zod": "^3.24.1"
   },
   "devDependencies": {
